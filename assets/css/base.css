@@ -1,0 +1,164 @@
+/* 共通スタイル（全ページ共通） */
+
+:root{
+    --vc-bg-start:#F1F8E9;
+    --vc-bg-end:#E8F5E9;
+
+    --vc-green:#8BC34A;
+    --vc-green-dark:#2E7D32;
+    --vc-green-mid:#33691E;
+    --vc-green-soft:#558B2F;
+    --vc-green-note:#689F38;
+    --vc-green-button:#4CAF50;
+
+    --vc-text:#333;
+    --vc-surface:white;
+
+    --vc-code-bg:#E8F5E9;
+    --vc-code-text:#1B5E20;
+    --vc-pre-bg:#FFF8DC;
+    --vc-pre-border:#DCEDC8;
+
+    --vc-card-radius:20px;
+    --vc-card-shadow:0 10px 30px rgba(46,125,50,.12);
+
+    --vc-font:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Hiragino Sans",
+    "Yu Gothic UI",
+    sans-serif;
+
+    --vc-font-mono:
+    "Consolas",
+    "Courier New",
+    monospace;
+}
+
+
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+    margin:0;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--vc-bg-start),
+        var(--vc-bg-end)
+    );
+
+    font-family:var(--vc-font);
+
+    color:var(--vc-text);
+}
+
+
+/* メイン */
+
+.container{
+    max-width:900px;
+    margin:50px auto;
+    padding:20px;
+}
+
+
+/* カード */
+
+.document{
+    background:var(--vc-surface);
+    padding:40px;
+    border-radius:var(--vc-card-radius);
+    border-top:6px solid var(--vc-green);
+    box-shadow:var(--vc-card-shadow);
+}
+
+
+/* 見出し */
+
+h1{
+    margin-top:0;
+    color:var(--vc-green-dark);
+    font-size:32px;
+}
+
+
+h2{
+    margin-top:35px;
+    padding-left:12px;
+    border-left:5px solid var(--vc-green);
+    color:var(--vc-green-mid);
+    font-size:21px;
+}
+
+
+h3{
+    margin-top:30px;
+    color:var(--vc-green-soft);
+}
+
+
+/* 本文 */
+
+p,li{
+    line-height:1.8;
+}
+
+
+ol,ul{
+    padding-left:25px;
+}
+
+
+.info{
+    color:var(--vc-green-note);
+    font-size:14px;
+}
+
+
+/* コード */
+
+code{
+    background:var(--vc-code-bg);
+    color:var(--vc-code-text);
+    padding:3px 7px;
+    border-radius:6px;
+    font-weight:bold;
+    font-family:var(--vc-font-mono);
+}
+
+
+pre{
+    background:var(--vc-pre-bg);
+    color:var(--vc-green-mid);
+    padding:22px;
+    border-radius:15px;
+    border:1px solid var(--vc-pre-border);
+    overflow:auto;
+    line-height:1.7;
+}
+
+
+/* 戻るボタン */
+
+.back{
+    display:inline-block;
+    margin-top:35px;
+    padding:12px 22px;
+    background:var(--vc-green-button);
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.2s;
+}
+
+
+.back:hover{
+    background:var(--vc-green-dark);
+    transform:translateY(-2px);
+}

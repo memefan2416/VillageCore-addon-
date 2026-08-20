@@ -1,0 +1,19 @@
+/* アドオン作成方法ページ固有スタイル */
+
+pre{
+    font-size:14px;
+
+    box-shadow:
+    inset 0 0 15px rgba(139,195,74,.12);
+}
+
+
+/* 補足ボックス */
+
+.callout{
+    background:var(--vc-bg-start);
+    border-radius:12px;
+    padding:15px;
+    margin-top:20px;
+    color:var(--vc-green-mid);
+}

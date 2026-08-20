@@ -1,0 +1,134 @@
+/* トップページ固有スタイル */
+
+body{
+    min-height:100vh;
+}
+
+
+.container{
+    margin:auto;
+    padding:70px 20px;
+}
+
+
+/* ヘッダー */
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+
+.logo{
+    width:90px;
+    height:90px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:var(--vc-green);
+    color:white;
+    font-size:40px;
+    box-shadow:
+    0 10px 25px rgba(76,175,80,.25);
+}
+
+
+h1{
+    margin-top:25px;
+    font-size:36px;
+}
+
+
+.subtitle{
+    color:var(--vc-green-soft);
+    font-size:15px;
+}
+
+
+/* カード */
+
+.document{
+    padding:35px;
+}
+
+
+.document h2{
+    margin-top:0;
+    padding-left:0;
+    border-left:none;
+    color:var(--vc-green-dark);
+    font-size:22px;
+}
+
+
+p,li{
+    line-height:normal;
+}
+
+
+/* メニュー */
+
+.menu{
+    list-style:none;
+    padding:0;
+    margin:25px 0 0;
+}
+
+
+.menu li{
+    margin:15px 0;
+}
+
+
+.menu a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px 20px;
+    background:var(--vc-bg-start);
+    border-radius:12px;
+    color:var(--vc-green-mid);
+    text-decoration:none;
+    font-weight:bold;
+    transition:.2s;
+}
+
+
+.menu a:hover{
+    background:#DCEDC8;
+    transform:translateX(5px);
+}
+
+
+/* アイコン */
+
+.icon{
+    font-size:20px;
+}
+
+
+/* フッター */
+
+.footer-note{
+    margin-top:30px;
+    text-align:center;
+    color:var(--vc-green-note);
+    font-size:13px;
+}
+
+
+/* スマホ対応 */
+
+@media(max-width:600px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .document{
+        padding:25px;
+    }
+
+}

@@ -1,0 +1,82 @@
+/* READMEページ固有スタイル */
+
+.container{
+    max-width:1000px;
+}
+
+
+.document{
+    padding:45px;
+}
+
+
+h1{
+    font-size:36px;
+}
+
+
+h2{
+    margin-top:45px;
+    border-left-width:6px;
+    font-size:1.5em;
+}
+
+
+ol,ul{
+    padding-left:40px;
+}
+
+
+code{
+    font-family:
+    Consolas,
+    monospace;
+}
+
+
+pre{
+    border-color:#DCE775;
+}
+
+
+/* 手順ブロック */
+
+.step{
+    margin-top:25px;
+    padding:20px;
+    border-left:5px solid var(--vc-green-button);
+    background:#F8FFF3;
+    border-radius:10px;
+}
+
+
+/* ポイント */
+
+.point{
+    margin-top:20px;
+    padding:18px;
+    background:var(--vc-code-bg);
+    border-left:5px solid var(--vc-green-button);
+    border-radius:10px;
+}
+
+
+/* 注意 */
+
+.warning{
+    margin-top:20px;
+    padding:18px;
+    background:#FFF8E1;
+    border-left:5px solid #FFC107;
+    border-radius:10px;
+}
+
+
+.back{
+    margin-top:40px;
+}
+
+
+.back:hover{
+    transform:none;
+}
